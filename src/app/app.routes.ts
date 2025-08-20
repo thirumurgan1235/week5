@@ -9,13 +9,13 @@ import { ParentComponent } from './answer8/parent.component';
 import { Answer7Component } from './answer7-component/answer7-component';
 
 export const routes: Routes = [
-  { path: '', redirectTo: 'q1', pathMatch: 'full' },
-  { path: 'q1', component: Answer1Component },
-  { path: 'q2', component: Answer2Component },
-  { path: 'q3', component: Answer3Component },
-  { path: 'q4', component: Answer4Component },
-  { path: 'q5', component: EmpListComponent },
-  { path: 'q6', component: EmpAddComponent },
-  { path: 'q7', component: Answer7Component },
-  { path: 'q8', component: ParentComponent },
+  { path: '', redirectTo: 'answer1', pathMatch: 'full' },
+  { path: 'aanswer1', component: Answer1Component },
+  { path: 'answer2', component: Answer2Component },
+  { path: 'answer3', component: Answer3Component },
+  { path: 'answer4', component: Answer4Component },
+  { path: 'answer5', component: EmpListComponent },
+  { path: 'answer6', component: EmpAddComponent },
+  { path: 'answer7', component: Answer7Component },
+  { path: 'answer8', component: ParentComponent },
 ];
